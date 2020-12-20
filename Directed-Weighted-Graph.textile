@@ -1,8 +1,4 @@
-**Ex2 src contains two packages:**
-•	**api**
-•	**gameClient**
 
-**api contains the following classes:**
 •	**NodeData**- implementing node_data interface.
 •	**DWGraph_DS**- implementing graph interface.
 •	**DWGraph_Algo**- implementing graph_algorithms interface.
