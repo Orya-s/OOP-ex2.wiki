@@ -8,6 +8,8 @@ Step 4: Remove the front node from the queue. Process it and find all its neighb
 Step 5: Go to Step 3.
 Step 6: Exit.
 
+![](https://www.google.com/search?q=bfs+algorithm+gif&tbm=isch&ved=2ahUKEwjiwMGysd3tAhWM0uAKHTj_ANoQ2-cCegQIABAA&oq=bfs+algorithm+gif&gs_lcp=CgNpbWcQAzIECAAQQzoCCAA6BggAEAgQHjoECAAQGFDuyQFY6NMBYJ3VAWgAcAB4AIABowGIAZsDkgEDMC4zmAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S7LfX6LvHYylgwe4_oPQDQ&bih=610&biw=1280#imgrc=vGH3kMUPHMCTPM)
+
 ## The Dijkstra algorithm-
 The Dijkstra function receives the source node and the destination node and is sets the weight of every edge in the path between them as the distance from the source node. Until the algorithm finds all the ways to get to the destination node, and sets the weight of destination node with the distance of the shortest path.
  Then this function returns the smallest weight of the destination node.
