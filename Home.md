@@ -3,10 +3,10 @@
 
 ### The Pokémon game is a project based on our implementation of a directed weighted graph, which contains nodes and edges, written with interfaces and classes that help implement requested methods and algorithms.
 
-### the main algorithms used are the Dijkstra algorithm and BFS algorithm.
+the main algorithms used are the Dijkstra algorithm and BFS algorithm.
 You can read about the algorithms [here](https://github.com/Orya-s/OOP-ex2/wiki/algorithms).
 
-### The goal of the game is to catch as many Pokémon as possible in a given time, with as little moves as possible.
+The goal of the game is to catch as many Pokémon as possible in a given time, with as little moves as possible.
 
-### Here are some of the scores we achieved by using the algorithms:
+Here are some of the scores we achieved by using the algorithms:
 [[https://github.com/Orya-s/OOP-ex2/blob/master/data/scores.png]]
