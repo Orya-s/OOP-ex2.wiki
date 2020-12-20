@@ -14,10 +14,10 @@ The Dijkstra function receives the source node and the destination node and is s
  Then this function returns the smallest weight of the destination node.
 
 
-## where are using this?
+## Where are we using this?
 The **BFS** algorithm is used to check if the graph is connected. By going from a random node and checking if he can reach all of the other nodes. After that we run the algorithm from the same node again, just this time we go only on edges that we are their dest node. Only if both test succeed is the graph indeed connected.
 
-The **Dijkstra **is used in order to find the shortest path between two nodes.
+The **Dijkstra** is used in order to find the shortest path between two nodes.
 
 The Dijkstra algorithm is extremely important in this project, it is how the agents decide who their next target is!!!
 
