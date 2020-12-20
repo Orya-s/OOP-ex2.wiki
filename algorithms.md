@@ -1,0 +1,13 @@
+## The BFS algorithm-
+Breadth first search is a general technique of traversing a graph. Breadth first search will always find the shortest path first. In this type of search the state space is represented in form of a tree. The nodes of the tree represent the start value, various intermediate states, and the final state. In this search a queue data structure is used, and it is level by level traversal. Breadth first search expands nodes in order of their distance from the root. It is a path finding algorithm that is capable of always finding the solution if one exists. The solution which is found is always the optional solution. 
+Algorithm:
+Step 1: Place the root node inside the queue.
+Step 2: If the queue is empty then stops and return failure.
+Step 3: If the front node of the queue is a goal node then stop and return success.
+Step 4: Remove the front node from the queue. Process it and find all its neighbors that are in ready state then place them inside the queue in any order.
+Step 5: Go to Step 3.
+Step 6: Exit.
+
+## The Dijkstra algorithm-
+The Dijkstra function receives the source node and the destination node and is sets the weight of every edge in the path between them as the distance from the source node. Until the algorithm finds all the ways to get to the destination node, and sets the weight of destination node with the distance of the shortest path.
+ Then this function returns the smallest weight of the destination node.
