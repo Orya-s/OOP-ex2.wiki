@@ -8,5 +8,5 @@ You can read about the algorithms [here](https://github.com/Orya-s/OOP-ex2/wiki/
 
 The goal of the game is to catch as many Pokémon as possible in a given time, with as little moves as possible.
 
-Here are some of the scores we achieved by using the algorithms:
+### Here are some of the scores we achieved by using the algorithms:
 [[https://github.com/Orya-s/OOP-ex2/blob/master/data/scores.png]]
