@@ -1,0 +1,67 @@
+**Ex2 src contains two packages:**
+•	**api**
+•	**gameClient**
+
+**api contains the following classes:**
+•	**NodeData**- implementing node_data interface.
+•	**DWGraph_DS**- implementing graph interface.
+•	**DWGraph_Algo**- implementing graph_algorithms interface.
+•	**DW_GraphJsonDeserializer**- implementing the load function (from DWGraph
+•	**edgeData**- implementing edge_data interface.
+•	**GeoLocation**- implementing geo_location interface.
+
+**gameClient contains the following classes:**
+•	**Arena**- the “Arena” on which the agents run and collect pokemon
+•	**CL_Agent**- All functions implemented on an Agent.
+•	**Ex2**- main 
+•	**MyFrame**- the frame on which the graph, pokemon, agents are shown.
+•	**MyLoginFrame**-  a frame made for login page.
+
+
+**NodeData **class represents the set of operations applicable on a node in a directed weighted graph.
+Each node in the graph contains a unique key and two lists of neighbors (edegs leaving and edges entering)- held in a HashMap<Integer, node_data>. The reason I chose to represent the list of neighbors in a HashMap is because it allows easy access to the nodes that are stored in the value part of the map, through the key part, which stores each neighboring node's unique key. 
+The HashMap data structure has a lot of useful methods, such as values() which returns a collection view of the values contained in the map, and will return a collection of the node's neighbors.
+The HashMap also allows to easily remove and add neighbors, with the remove (Object key, Object value) and put (K key, V value) methods.
+
+**DWGraph_DS **class represents a directional weighted graph, represented by a HashMap.
+The reason we chose to represent the graph in a HashMap is because it allows easy access to each node in the graph, therefor questions like whether two nodes are connected and how many edges are in the graph can be answered in O(1). Adding a new node to the graph, or connecting two nodes in the graph with an edge, can also be done easily in O(1). Connecting simply requires adding each of the nodes to the other node's neighbors list, and removing an edge requires removing each of the nodes from the other node's neighbors list. 
+Removing a node from the graph takes approximately O(n) (|V|=n). First I iterate the lists of neighbors(in and out) of the node to remove the edges between them, and then remove the node from the graph with the HashMap remove method which takes O(1).
+  
+**DWGraph_Algo **class represents the regular Graph Theory algorithms including:
+0.	clone()  (copy)
+Computing a deep copy of the graph, through a copy constructor in the DWGraph_DS class. First creating a new HashMap, then creating new nodes and setting the keys as the keys from the original graph's nodes. Then after the graph contains all the nodes connecting all the edges that are connected in the original graph.
+1.	init(graph g)
+Initializing the graph on which this set of algorithms operates on to graph g. returns a shallow copy (a pointer) of the graph.
+2.	isConnected()
+Returns true if the graph is connected- there is a valid path from every node to each other node. This function is using the BFS algorithm TWICE!(once on edges “leaving” from nodes, and once one edges ”entering” the nodes), which sets the tag of each node in the graph as an int, representing the distance of the node from the node that the BFS function is using. After each node in the graph has a tag, the function is checking whether there's a node in the graph with the tag (-1) , which means there isn't a valid path to this node from any other node - meaning the graph is not connected.
+3.	int shortestPathDist(int src, int dest)
+Returns the length of the shortest path between two nodes- source and destination.
+This function is using the Dijkstra algorithm. The Dijkstra function is getting the source node and
+ is setting the tag of every node in the graph as the distance from this node. Then to get the distance of the shortest path between the two nodes, this function returns the tag of the destination node. If there isn't a valid path between the two nodes the function returns -1.
+4.	List<node_data> shortestPath(int src, int dest)
+Returns the shortest path between source to destination as an ordered list of nodes.
+The function uses Dijkstra algorithm. The Dijkstra function receives the source node and
+is setting the tag of every node in the graph as the distance from this node. Then this function is using the BFS_path function which creates the shortest path from the source node to the destination node, by adding the destination node to the list, and then adding the previous node of the path by checking which of the node's neighbors
+has the right tag for the path (the node's tag -1). The process continuous until the source node is at the beginning of the list.
+In case there isn't a valid path between the two nodes the function returns null.
+
+**edgeData **class represents the set of operations applicable on an edge, including getters and setters.
+
+**Arena **class represents a multi Agents Arena which move on a graph and grabs Pokémon.
+has a constructor, which builds a graph, which you can set Pokémon and agents on.  Has getters, checks if there is a Pokémon on edge….
+
+**MyFrame **class represents a GUI class to present a game on a graph(Frame is resizable). In order of making the image stable we drew the graphics on a panel which is located on the frame.  The frame(panel) prints the graph, agents, Pokémon, time left to the end, and the amount of points each agent has collected.
+
+**MyLoginFrame **class represents a GUI class to present a login window for the game. It has two windows’, one in which you place you ID and one where you place the level you would like to play (0-23).  Note: default if nothing is entered, plays level 11.
+
+**CL_Agent **class represents an agent in the game. It has a constructor, it updates the location of agents by reading a json file, and can also sent out to json file its information. Has getters, and setters for the value of Pokémon’s he has received so far, for next node and current node, for speed…
+
+**CL_Pokemon **class represents a Pokémon in the game. . It has a constructor, reads where the Pokémon are from json string. Has getters and setters for the Pokémon edge location, location, value, type.
+
+**Ex2 **class represent the main function on which this project works. Ex2 uses all the other class we have created in order to catch as many Pokémon as possible. Starts by creating login frame, where we receive wanted level and player ID.
+Next its starts the game with given level and ID with the main frame. 
+The Algorithm: We start by marking each of the graph’s nodes with -1, so that way the agents know that no one is on there way to that edge. Next we check for each agent where his destination is(the source node of wanted Pokémon) and mark on the HashMap that someone is heading there(to make sure no one else will go there as well. 
+After picking the destination we make sure the agent is not marked as going to another node, and then we check if there are any other close Pokémon so we can mark the agent on them and that way make sure no one else will “waste” their time going to it. 
+And final when the agent reaches the source node of the Pokémon it makes the “final” move and collects the Pokémon.
+At first the agent is asked to make a move rarely because he moves slowly, later on the game when the agent receives more points he starts moving faster So we call move more frequently (in order that the agent won’t pass a Pokémon without collecting it).
+  
