@@ -11,10 +11,10 @@ Step 6: Exit.<br />
 
 ## The Dijkstra algorithm-<br />
 The Dijkstra function receives the source node and the destination node and is sets the weight of every edge in the path between them as the distance from the source node. Until the algorithm finds all the ways to get to the destination node, and sets the weight of destination node with the distance of the shortest path.
- Then this function returns the smallest weight of the destination node.
+Then this function returns the smallest weight of the destination node.
 
 
-## Where are we using this?
+## Where are we using this? <br />
 The **BFS** algorithm is used to check if the graph is connected. By going from a random node and checking if he can reach all of the other nodes. After that we run the algorithm from the same node again, just this time we go only on edges that we are their dest node. Only if both test succeed is the graph indeed connected.
 
 The **Dijkstra** is used in order to find the shortest path between two nodes.
