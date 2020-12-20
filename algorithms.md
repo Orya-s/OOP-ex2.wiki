@@ -7,7 +7,6 @@ Step 3: If the front node of the queue is a goal node then stop and return succe
 Step 4: Remove the front node from the queue. Process it and find all its neighbors that are in ready state then place them inside the queue in any order.
 Step 5: Go to Step 3.
 Step 6: Exit.
-
 ![](https://www.google.com/search?q=bfs+algorithm+gif&tbm=isch&ved=2ahUKEwjiwMGysd3tAhWM0uAKHTj_ANoQ2-cCegQIABAA&oq=bfs+algorithm+gif&gs_lcp=CgNpbWcQAzIECAAQQzoCCAA6BggAEAgQHjoECAAQGFDuyQFY6NMBYJ3VAWgAcAB4AIABowGIAZsDkgEDMC4zmAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=S7LfX6LvHYylgwe4_oPQDQ&bih=610&biw=1280#imgrc=vGH3kMUPHMCTPM)
 
 ## The Dijkstra algorithm-
