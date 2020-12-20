@@ -1,4 +1,4 @@
-### The goal of the game is to have the agents(red dots) collect as many Pokémon(blue dots) as they can.
+### The goal of the game is to have the agents (red dots) collect as many Pokémon (blue dots) as they can.
 The agents move around by using an algorithm written by us.
  
 ### How the Algorithm works: 
