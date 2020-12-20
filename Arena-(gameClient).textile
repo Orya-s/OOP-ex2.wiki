@@ -4,10 +4,12 @@ has a constructor, which builds a graph, which you can set Pokémon and agents o
 **MyFrame** class represents a GUI class to present a game on a graph(Frame is resizable). In order of making the image stable we drew the graphics on a panel which is located on the frame.  The frame(panel) prints the graph, agents, Pokémon, time left to the end, and the amount of points each agent has collected. <br />
 
 [[https://github.com/Orya-s/OOP-ex2/blob/master/data/level11.png]] <br />
+
 **MyLoginFrame** class represents a GUI class to present a login window for the game. It has two windows’, one in which you place you ID and one where you place the level you would like to play (0-23).  Note: default if nothing is entered, plays level 11. <br />
 
 [[https://github.com/Orya-s/OOP-ex2/blob/master/data/login.png]] <br />
-**CL_Agent** class represents an agent in the game. It has a constructor, it updates the location of agents by reading a json file, and can also sent out to json file its information. Has getters, and setters for the value of Pokémon’s he has received so far, for next node and current node, for speed…
+
+**CL_Agent** class represents an agent in the game. It has a constructor, it updates the location of agents by reading a json file, and can also sent out to json file its information. Has getters, and setters for the value of Pokémon’s he has received so far, for next node and current node, for speed.
 
 **CL_Pokemon** class represents a Pokémon in the game. It has a constructor, reads where the Pokémon are from json string. Has getters and setters for the Pokémon edge location, location, value, type.
 
